@@ -1,0 +1,6 @@
+{
+  "name": "Unit 4 Atlas",
+  "description": "Interactive chemistry study atlas for Nanomaterials, Polymers, and Green Chemistry with visual labs, flashcards, practice quizzes, and original PDF notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
